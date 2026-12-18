@@ -1,0 +1,10 @@
+Closes #
+
+What changed:
+
+How I tested it:
+
+- [ ] Tests pass locally
+- [ ] OpenAPI updated (if an endpoint changed)
+- [ ] ER diagram updated (if the schema changed)
+- [ ] No banned tool added

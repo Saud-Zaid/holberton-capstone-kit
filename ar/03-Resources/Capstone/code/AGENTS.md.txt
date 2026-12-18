@@ -1,0 +1,29 @@
+# AGENTS.md: {project-name} code repository
+
+This folder is its own git repository inside the team's Stratum vault. Only this file and this
+repository's git apply here. Edit, stage, commit and push only in this repository. For a change
+in the vault (decisions, done, remaining, research), stop and ask the user to start a session
+at the vault root.
+
+The team kit is at ../../../03-Resources/Capstone/ (read only from here).
+
+## Branches
+- Never commit to main. One branch per issue: <type>/<issue-number>-<short-desc>,
+  for example feat/42-login-form. Types: feat, fix, docs, test, refactor, chore.
+
+## Commits
+- Conventional Commits: type(scope): summary, for example feat(auth): add logout endpoint.
+
+## Pull requests
+- Title in the same format. Body: "Closes #<issue>" and "Refs DR-<n>" when a team decision applies.
+- At least one approval from a member of another area. CI green. Under 400 changed lines, or say why.
+- Line "AI-assisted: yes/no, and where" ({policy from decision D-14}).
+
+## CI and compliance
+- .github/workflows/ci.yml runs lint, tests and build on every PR.
+- .github/workflows/compliance.yml runs scripts/check_banned.sh: no BaaS, no hosted auth provider,
+  no fake persistence. Never weaken or skip it; a failure means the change is wrong.
+
+## Never
+- Secrets in the repository (use .env, keep .env.example without values).
+- Edit files outside this folder.
