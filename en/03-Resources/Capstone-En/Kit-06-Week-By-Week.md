@@ -141,6 +141,7 @@ git branch -d docs/7-add-my-name
 
 - Rehearse the presentation at least twice, once in front of someone from outside the team.
 - A backup plan if the deployment goes down during the presentation: a recorded video of the main flow.
+- Share your lessons with the next cohort ([Lessons from previous cohorts](./Kit-11-Cohort-Lessons.md)).
 
 ## If you fall behind: what to drop first
 

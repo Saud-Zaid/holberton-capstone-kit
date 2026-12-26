@@ -100,6 +100,6 @@ One line per term, in English alphabetical order. Back to: [Start here](../../02
 | .gitignore | A file that tells git what to ignore and not save |
 | Submodule | A repository inside a repository; the outer one stores the version number of the inner one |
 | AGENTS.md | A rules file that an AI agent reads first when it starts in the folder |
-| Stratum | A ready-made folder for notes and projects that an AI agent organizes; it checks every change and saves every version |
+| Stratum | A ready-made folder for notes and projects that an AI agent organizes; its changes are checked before they are saved, and every saved version is kept |
 | Blueprint pack | A bundle of templates and files added to a Stratum vault with one command and updated with one command |
 | Vault | The main folder in Stratum or Obsidian that holds all the notes |

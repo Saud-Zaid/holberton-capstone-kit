@@ -26,6 +26,7 @@ This kit is a guide for any Holberton team working on the capstone project (Port
 | [Design inputs](../../03-Resources/Capstone-En/Kit-07-Design-Inputs.md) | Weeks 3 and 4 |
 | [Ready-made templates](../../03-Resources/Capstone-En/Kit-08-Templates.md) | When needed: team agreement, mentor questions, meeting minutes, weekly report |
 | [Common pitfalls and lessons](../../03-Resources/Capstone-En/Kit-09-Pitfalls-And-Lessons.md) | Week 1, then whenever you fall behind |
+| [Lessons from previous cohorts](../../03-Resources/Capstone-En/Kit-11-Cohort-Lessons.md) | Week 1, when you are stuck, and week 12 |
 | [The kit inside Stratum](../../03-Resources/Capstone-En/Kit-10-Stratum-Layer.md) | If you use Stratum and an AI agent |
 
 ## Choose your track
@@ -105,4 +106,4 @@ The kit is built on only two texts from the program: **the technical rules** and
 - **License (proposed):** text under CC BY 4.0, the common license for educational material ([choosealicense](https://choosealicense.com/licenses/cc-by-4.0/)). Code and code templates under MIT.
 - **Before sharing it with other teams:** try it with 3–5 students from two teams at different levels. Ask them to prepare their first week from it, and fix whatever they get stuck on.
 - **With Stratum:** the kit is designed as a layer on top of Stratum (a shared team vault with the code repository inside it), and it works without Stratum as plain Markdown ([The kit inside Stratum](../../03-Resources/Capstone-En/Kit-10-Stratum-Layer.md)).
-- **Updates:** each term, the team that used the kit adds its lessons to [Common pitfalls](../../03-Resources/Capstone-En/Kit-09-Pitfalls-And-Lessons.md) and updates any free-tier limit that changed in the tools.
+- **Updates:** each term, the team that used the kit shares its lessons through [Lessons from previous cohorts](../../03-Resources/Capstone-En/Kit-11-Cohort-Lessons.md) and reports any free-tier limit that changed in the tools.

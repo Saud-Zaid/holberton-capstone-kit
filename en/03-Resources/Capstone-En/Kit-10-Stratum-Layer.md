@@ -15,7 +15,7 @@ Back: [Start here](../../02-Areas/Capstone-En/Capstone-En.md).
 
 ## What Stratum is, in simple terms
 
-Stratum is a ready-made folder for notes and projects. An AI agent (Claude Code, Codex, Cursor or Gemini CLI) keeps it in order, following rules written in an AGENTS.md file. Every change is checked before it is saved, and every version is kept in git and can be restored. Obsidian is optional. Source: github.com/Saud-Zaid/Stratum.
+Stratum is a ready-made folder for notes and projects. An AI agent (Claude Code, Codex, Cursor or Gemini CLI) keeps it in order, following rules written in an AGENTS.md file. Its changes are checked before they are saved, and every saved version is kept in git and can be restored. Obsidian is optional. Source: github.com/Saud-Zaid/Stratum.
 
 **The kit and Stratum complete each other:** Stratum gives you the organized place, the agent, the checks and the version history. The kit tells the agent what to do in the capstone project: ask the team the decision questions, record the decisions, and track what is done and what remains.
 

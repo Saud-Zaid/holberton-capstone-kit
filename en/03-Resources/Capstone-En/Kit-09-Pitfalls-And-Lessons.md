@@ -77,18 +77,6 @@ If you test with real users:
 - Do not put their real data in the deployed database; use test accounts.
 - [assumption: In Saudi Arabia, the Personal Data Protection Law (PDPL) applies to collecting personal data. We did not check how it applies to student projects. Ask the mentor.]
 
-## Lessons from a previous team
+## Cohort lessons
 
-[Cashmire](https://github.com/ClaymeCall/holbertonschool-cashmire) is a Holberton portfolio project (Django, DRF, PostgreSQL, and SvelteKit). It is public and has open issues. Its problems show what to put into the design early:
-
-| What they faced (issue number) | What to do |
-| :--- | :--- |
-| Replacing mock APIs in the frontend with real endpoints came late (#92) | Mocks on the branch only until the endpoint is merged, and the main branch on the real API |
-| CSRF origins setup was incomplete and blocked all edit actions from the deployed frontend (#130) | The authentication and origins decision in an ADR in week 4, and a test of it on the deployment in week 5 |
-| Making sure migrations run from an empty database (#71), and health checks in compose (#69) | Part of the walking skeleton in week 5 |
-| SQL injection and XSS holes and errors that leak internal details were fixed at the end of the project (#60, #61, #62) | A security list in the QA plan, and checks in CI from week 5 |
-| Revealing whether an email exists at sign-up, and insecure default secret values (#145, #146) | Stories for negative cases in the design, and Q-SEC-2 and Q-SEC-3 |
-
-Their docs folder is split into: api-design, erd, git-workflow, mvp-scope, decisions, specs. This split is a good start for your own documentation folder.
-
-Add your own lessons here at the end of the project, for the teams after you.
+Lessons from earlier teams and projects are in [Lessons from previous cohorts](./Kit-11-Cohort-Lessons.md).

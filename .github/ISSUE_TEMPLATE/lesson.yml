@@ -1,0 +1,68 @@
+name: "درس من فريقنا / A lesson from our team"
+description: "مشكلة واجهتوها وكيف حليتوها / A problem you faced and how you solved it"
+title: "[lesson] "
+body:
+  - type: markdown
+    attributes:
+      value: "هذا الـ issue عام. لا تكتبون أسماء أشخاص ولا روابط أو مفاتيح خاصة. / This issue is public. No names of people, private links or keys."
+  - type: input
+    id: problem
+    attributes:
+      label: "المشكلة في سطر / The problem in one line"
+    validations:
+      required: true
+  - type: input
+    id: term
+    attributes:
+      label: "الترم والسنة / Term and year"
+    validations:
+      required: true
+  - type: input
+    id: type
+    attributes:
+      label: "نوع المشروع والمسار / Project type and track"
+    validations:
+      required: true
+  - type: input
+    id: week
+    attributes:
+      label: "في أي أسبوع ظهرت / Week it showed up"
+    validations:
+      required: false
+  - type: textarea
+    id: happened
+    attributes:
+      label: "وش صار / What happened"
+    validations:
+      required: true
+  - type: textarea
+    id: tried
+    attributes:
+      label: "وش جربتوا وما نفع / What did not work"
+    validations:
+      required: false
+  - type: textarea
+    id: solved
+    attributes:
+      label: "وش حلها / What solved it"
+    validations:
+      required: true
+  - type: textarea
+    id: advice
+    attributes:
+      label: "نصيحتكم / Your advice"
+    validations:
+      required: false
+  - type: input
+    id: team
+    attributes:
+      label: "اسم الفريق (اختياري، بموافقة الأعضاء) / Team name (optional, with consent)"
+    validations:
+      required: false
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: "موافقة / Consent"
+      options:
+        - label: "ما فيه أسماء أشخاص ولا أسرار، ونوافق ينضاف للحقيبة برخصة MIT. / No names or secrets, and we agree it may be added to the kit under MIT."
+          required: true
