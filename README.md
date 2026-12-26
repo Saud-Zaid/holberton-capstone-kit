@@ -38,7 +38,7 @@ The page, to open in week 1 and again when you are stuck: [English](en/03-Resour
 
 You only need GitHub, VS Code or any Markdown editor.
 
-1. Read the `en/` or `ar/` folder here, or download `capstone-en-0.2.0-markdown.zip` (English) or `capstone-0.2.0-markdown.zip` (Arabic) from the [latest release](https://github.com/Saud-Zaid/holberton-capstone-kit/releases/latest).
+1. Read the `en/` or `ar/` folder here, or download `capstone-en-0.2.1-markdown.zip` (English) or `capstone-0.2.1-markdown.zip` (Arabic) from the [latest release](https://github.com/Saud-Zaid/holberton-capstone-kit/releases/latest).
 2. Open the start page: `02-Areas/Capstone-En/Capstone-En.md` (English) or `02-Areas/Capstone/Capstone.md` (Arabic). The folder names come from the note system the kit also supports; you can ignore them.
 3. The code repository files are in `03-Resources/<Capstone or Capstone-En>/code/`. Copy the ones you want into your team's repository. Files ending in `.md.txt` are stored that way so note apps do not treat them as notes; drop the `.txt` when you copy them (`AGENTS.md.txt` becomes `AGENTS.md`).
 4. The templates are plain Markdown. A few lines at the top hold tags such as `<% tp.date.now("YYYY-MM-DD") %>`, which one Obsidian plugin fills in; in GitHub or VS Code, type the date and the title in their place.
@@ -53,13 +53,13 @@ You only need GitHub, VS Code or any Markdown editor.
 It needs Stratum 1.0.0-beta.10 or newer.
 
 1. Download the pack file and its `.sha256` file from the [latest release](https://github.com/Saud-Zaid/holberton-capstone-kit/releases/latest), and keep them side by side, outside your vault:
-   - English: `capstone-en-0.2.0.stratum-pack.zip` and `capstone-en-0.2.0.sha256`
-   - Arabic: `capstone-0.2.0.stratum-pack.zip` and `capstone-0.2.0.sha256`
-2. Ask your agent: «Add this pack file: ~/Downloads/capstone-en-0.2.0.stratum-pack.zip». Or run it yourself in the vault, a dry run first:
+   - English: `capstone-en-0.2.1.stratum-pack.zip` and `capstone-en-0.2.1.sha256`
+   - Arabic: `capstone-0.2.1.stratum-pack.zip` and `capstone-0.2.1.sha256`
+2. Ask your agent: «Add this pack file: ~/Downloads/capstone-en-0.2.1.stratum-pack.zip». Or run it yourself in the vault, a dry run first:
 
    ```sh
-   .venv/bin/python AI-Agent/scripts/blueprint.py install ~/Downloads/capstone-en-0.2.0.stratum-pack.zip --dry-run
-   .venv/bin/python AI-Agent/scripts/blueprint.py install ~/Downloads/capstone-en-0.2.0.stratum-pack.zip
+   .venv/bin/python AI-Agent/scripts/blueprint.py install ~/Downloads/capstone-en-0.2.1.stratum-pack.zip --dry-run
+   .venv/bin/python AI-Agent/scripts/blueprint.py install ~/Downloads/capstone-en-0.2.1.stratum-pack.zip
    ```
 
    The install refuses the file if its sha256 (a fingerprint of the file) does not match the `.sha256` beside it. It writes the kit's files only under its own folders (`Templates/Capstone-En/`, `02-Areas/Capstone-En/`, `03-Resources/Capstone-En/` and `AI-Agent/skills/bp-capstone-en/`), plus Stratum's own record of the install. It never writes over a file you already have.
@@ -67,13 +67,13 @@ It needs Stratum 1.0.0-beta.10 or newer.
 
 The Arabic and English packs can be installed side by side.
 
-**Already have 0.1.0?** Download the new pack file and its `.sha256` file, and ask your agent to update the kit with that file, or run `blueprint.py update` in place of `install`. Add `--dry-run` to see what it would change before it writes anything.
+**Already have an earlier version?** Download the new pack file and its `.sha256` file, and ask your agent to update the kit with that file, or run `blueprint.py update` in place of `install`. Add `--dry-run` to see what it would change before it writes anything.
 
 </details>
 
 ## Status
 
-The current version is 0.2.0. It adds the lessons page, its template and the form. The kit has not yet been tried with a student team. Please open an issue if something is wrong or unclear.
+The current version is 0.2.1. Version 0.2.0 added the lessons page, its template and the form; 0.2.1 corrects one row of that page. The kit has not yet been tried with a student team. Please open an issue if something is wrong or unclear.
 
 ## License
 
@@ -90,9 +90,9 @@ The current version is 0.2.0. It adds the lessons page, its template and the for
 > كاتب الحقيبة طالب، وHolberton ما راجعتها ولا اعتمدتها. كلام المنتور وقواعد البرنامج يجون أول.
 
 - **دروس الدفعات السابقة:** [الصفحة هنا](ar/03-Resources/Capstone/Kit-11-Cohort-Lessons.md). ما وصلنا درس من دفعة سابقة للحين؛ اللي فيها الحين ملاحظات من مشروع واحد منشور (Cashmire) وطريقة الإرسال. في الأسبوع ١٢، أو أول ما تحلون مشكلة تستاهل، أرسلوها من [نموذج الدروس](https://github.com/Saud-Zaid/holberton-capstone-kit/issues/new?template=lesson.yml). تحتاجون حساب GitHub، والنموذج يفتح issue **عام** باسم حسابكم: لا تكتبون أسماء أشخاص ولا روابط أو مفاتيح خاصة. اسم الفريق اختياري وبموافقة كل أعضائه. اللي ينقبل ينضاف في إصدار لاحق برخصة MIT.
-- **كملفات Markdown عادية:** افتحوا [الصفحة العربية](ar/02-Areas/Capstone/Capstone.md)، أو نزّلوا `capstone-0.2.0-markdown.zip` من [آخر إصدار](https://github.com/Saud-Zaid/holberton-capstone-kit/releases/latest). ملفات مستودع الكود في `03-Resources/Capstone/code/`، وأي ملف ينتهي بـ `.md.txt` شيلوا منه `.txt` لما تنسخونه.
-- **مع [Stratum](https://github.com/Saud-Zaid/Stratum)** (‏1.0.0-beta.10 أو أحدث، اختياري): نزّلوا `capstone-0.2.0.stratum-pack.zip` و`capstone-0.2.0.sha256` وخلوهم جنب بعض برا الخزنة، وقولوا للوكيل: «Add this pack file» مع مسار الملف. بعدها افتحوا `02-Areas/Capstone/Capstone.md`. وإذا عندكم 0.1.0، نزّلوا الملفين الجديدين واطلبوا من الوكيل يحدّث الحقيبة.
+- **كملفات Markdown عادية:** افتحوا [الصفحة العربية](ar/02-Areas/Capstone/Capstone.md)، أو نزّلوا `capstone-0.2.1-markdown.zip` من [آخر إصدار](https://github.com/Saud-Zaid/holberton-capstone-kit/releases/latest). ملفات مستودع الكود في `03-Resources/Capstone/code/`، وأي ملف ينتهي بـ `.md.txt` شيلوا منه `.txt` لما تنسخونه.
+- **مع [Stratum](https://github.com/Saud-Zaid/Stratum)** (‏1.0.0-beta.10 أو أحدث، اختياري): نزّلوا `capstone-0.2.1.stratum-pack.zip` و`capstone-0.2.1.sha256` وخلوهم جنب بعض برا الخزنة، وقولوا للوكيل: «Add this pack file» مع مسار الملف. بعدها افتحوا `02-Areas/Capstone/Capstone.md`. وإذا عندكم إصدار أقدم، نزّلوا الملفين الجديدين واطلبوا من الوكيل يحدّث الحقيبة.
 
-الإصدار الحالي 0.2.0: أضاف صفحة دروس الدفعات وقالبها ونموذج الإرسال. الحقيبة ما جربها فريق للحين. إذا لقيتوا خطأ أو شي مو واضح، افتحوا issue.
+الإصدار الحالي 0.2.1. إصدار 0.2.0 أضاف صفحة دروس الدفعات وقالبها ونموذج الإرسال، و0.2.1 صحح صف واحد في الصفحة. الحقيبة ما جربها فريق للحين. إذا لقيتوا خطأ أو شي مو واضح، افتحوا issue.
 
 الرخصة: [MIT](LICENSE).

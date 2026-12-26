@@ -51,7 +51,7 @@ The form opens a **public** issue that anyone can read. Do not write the names o
 | Replacing mock APIs in the frontend with real endpoints came late (#92) | Mocks on the branch only until the endpoint is merged, and the main branch on the real API |
 | CSRF origins setup was incomplete and blocked all edit actions from the deployed frontend (#130) | The authentication and origins decision in an ADR in week 4, and a test of it on the deployment in week 5 |
 | Making sure migrations run from an empty database (#71), and health checks in compose (#69) | Part of the walking skeleton in week 5 |
-| SQL injection and XSS holes and errors that leak internal details were fixed at the end of the project (#60, #61, #62) | A security list in the QA plan, and checks in CI from week 5 |
+| SQL injection holes and errors that leak internal details were fixed at the end of the project (#61, #62), and the XSS holes are still open (#60, as of 2026-12-26) | A security list in the QA plan, and checks in CI from week 5 |
 | Revealing whether an email exists at sign-up, and insecure default secret values (#145, #146) | Stories for negative cases in the design, and Q-SEC-2 and Q-SEC-3 |
 
 Their docs folder is split into: api-design, erd, git-workflow, mvp-scope, decisions, specs. This split is a good start for your own documentation folder.
